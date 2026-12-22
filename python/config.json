@@ -1,0 +1,5 @@
+{
+  "project": "vMAR.LSS.Validacion",
+  "module": "validacion",
+  "target": "lss_h11_native"
+}

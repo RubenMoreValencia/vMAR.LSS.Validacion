@@ -1,0 +1,22 @@
+[
+  {
+    "repository": "https://github.com/RubenMoreValencia/vMAR.LSS.EN",
+    "required": "vMAR.LSS.EN"
+  },
+  {
+    "repository": "https://github.com/RubenMoreValencia/vMAR",
+    "required": "vMAR"
+  },
+  {
+    "repository": "https://github.com/RubenMoreValencia/vMAR.Prototypes",
+    "required": "vMAR.Prototypes"
+  },
+  {
+    "repository": "https://github.com/RubenMoreValencia/vMAR.MLP",
+    "required": "vMAR.MLP"
+  },
+  {
+    "repository": "https://github.com/RubenMoreValencia/vMAR.ML",
+    "required": "vMAR.ML"
+  }
+]

@@ -1,0 +1,31 @@
+id	group	split	label	question
+t01	g01	train	evidence	What evidence confirms the result?
+t02	g02	train	evidence	Which evidence supports the claim?
+t03	g03	train	evidence	What evidence is available?
+t04	g04	train	evidence	Which evidence supports the finding?
+t05	g05	train	evidence	What evidence confirms the change?
+t06	g06	train	evidence	Which evidence is relevant?
+t07	g07	train	process	How does the system work?
+t08	g08	train	process	How does the process change?
+t09	g09	train	process	How can the method improve?
+t10	g10	train	process	How does the model respond?
+t11	g11	train	process	How do the stages connect?
+t12	g12	train	process	How is the result produced?
+t13	g13	train	causality	Why does the error decrease?
+t14	g14	train	causality	Why does the model change?
+t15	g15	train	causality	Why is the result different?
+t16	g16	train	causality	Why does the process stop?
+t17	g17	train	causality	Why do the observations differ?
+t18	g18	train	causality	Why does the adjustment help?
+v01	g19	validation	evidence	Which evidence confirms the observation?
+v02	g20	validation	process	How does the procedure operate?
+v03	g21	validation	causality	Why does the variable increase?
+s01	g22	test	evidence	What evidence supports this conclusion?
+s02	g23	test	evidence	Which evidence confirms the improvement?
+s03	g24	test	process	How does the procedure evolve?
+s04	g25	test	process	How can the response be generated?
+s05	g26	test	causality	Why does the intervention matter?
+s06	g27	test	causality	Why is the error lower?
+s07	g28	test	evidence	Can you show evidence for the result?
+s08	g29	test	process	Describe the mechanism of the procedure.
+s09	g30	test	causality	Explain the cause of the difference.

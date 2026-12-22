@@ -1,0 +1,11 @@
+build*/
+.providers/
+__pycache__/
+.DS_Store
+
+.build-python/
+__pycache__/
+*.pyc
+.providers/
+build-h12/
+release-h12/

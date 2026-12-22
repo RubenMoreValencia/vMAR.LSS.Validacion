@@ -1,0 +1,13 @@
+cmake_minimum_required(VERSION 3.21)
+project(lss_python_consumer LANGUAGES C)
+include(CTest)
+set(CMAKE_RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/bin")
+add_subdirectory("${CMAKE_CURRENT_SOURCE_DIR}/.." native)
+# GCC diagnoses legacy formatting in the pinned upstream ADTR sources.
+if(CMAKE_C_COMPILER_ID STREQUAL "GNU")
+  foreach(t vmar_adtr vmar_adtr_shared)
+    if(TARGET ${t})
+      target_compile_options(${t} PRIVATE -Wno-error=misleading-indentation)
+    endif()
+  endforeach()
+endif()

@@ -1,0 +1,15 @@
+{
+  "project": "vMAR.LSS.Validacion",
+  "milestone": "LSS-H11",
+  "version": "0.1.0-candidate",
+  "state": "candidate-pending-local-acceptance",
+  "provider_lock": "docs/proveedores.lock",
+  "validation": {
+    "native_direct_gcc": "passed",
+    "python_integrated": "passed",
+    "negative": "passed",
+    "cmake": "pending",
+    "r": "pending",
+    "macos": "pending"
+  }
+}
