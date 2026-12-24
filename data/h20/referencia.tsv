@@ -1,0 +1,16 @@
+case	relations
+c01	control|validation|improvement|positive|asserted
+c02	control|validation|improvement|negative|asserted
+c03	strategy|reduction|error|positive|possible
+c04	strategy|reduction|error|positive|possible
+c05	evidence|reduction|error|negative|asserted
+c06	evidence|reduction|error|positive|asserted
+c07	adjustment|validation|improvement|positive|asserted
+c08	adjustment|validation|improvement|negative|asserted
+c09	-
+c10	process|activation|memory|positive|asserted
+c11	process|activation|memory|positive|asserted
+c12	-
+c13	-
+c14	strategy|validation|improvement|positive|asserted
+c15	adjustment|reduction|error|positive|asserted

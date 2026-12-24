@@ -45,3 +45,8 @@ From the project root, run examples with PYTHONPATH=python to enable imports.
 ## Validation and publication
 
 See RELEASE_ID.json for historical status and docs/VALIDACION_PUBLICACION.md for current checks. Preserve contracts and R references. Publish this directory as the repository root. The owner manages commits and publication.
+
+
+## H18 curation validation
+
+Enable `LSS_H18_CURACION` for the C auditor and evaluation CLI. R independently checks selection, costs and review records on synthetic data. See `docs/ALCANCE_H18.md`.

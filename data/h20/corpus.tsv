@@ -1,0 +1,16 @@
+case	doc	lang	revision	source	question	anchor	pred_start	pred_end
+c01	docA	es	1	El control confirma la mejora.	¿Qué evidencia confirma la mejora?	0	11	19
+c02	docB	en	1	Control does not confirm improvement.	What evidence is available?	0	17	24
+c03	docC	es	1	La estrategia puede reducir el error.	¿Cómo reduce la estrategia el error?	0	20	27
+c04	docD	en	1	The strategy may reduce the error.	How does strategy reduce error?	0	17	23
+c05	docE	es	1	La evidencia no reduce el error.	¿Por qué reduce el error?	0	16	22
+c06	docF	en	1	Evidence reduces error.	Why does evidence reduce error?	0	9	16
+c07	docR	es	1	El ajuste confirma la mejora.	¿Qué confirma el ajuste?	0	10	18
+c08	docR	es	2	El ajuste no confirma la mejora.	¿Qué confirma el ajuste?	0	13	21
+c09	docG	en	1	Control confirms.	What does control confirm?	-	0	0
+c10	docH	es	1	El proceso activa la memoria.	¿Qué activa la memoria?	0	11	17
+c11	docI	en	1	The process activates memory.	What activates memory?	0	12	21
+c12	docJ	es	1	La evidencia no solo confirma el proceso.	¿Qué evidencia hay?	-	0	0
+c13	docK	en	1	Unknown reduces error.	What reduces error?	-	0	0
+c14	docL	es	1	La estrategia confirma la mejora.	¿Qué confirma la estrategia?	0	14	22
+c15	docM	en	1	The adjustment reduces error.	How does adjustment reduce error?	0	15	22
